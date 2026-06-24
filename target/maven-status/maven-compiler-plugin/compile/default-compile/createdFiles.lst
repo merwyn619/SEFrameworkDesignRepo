@@ -1,0 +1,8 @@
+rsa\pageobjects\CartPage.class
+rsa\resources\ExtentReporterNG.class
+rsa\pageobjects\ConfirmationPage.class
+rsa\pageobjects\LandingPage.class
+rsa\pageobjects\CheckoutPage.class
+rsa\pageobjects\OrderPage.class
+rsa\AbstractComponents\AbstractComponents.class
+rsa\pageobjects\ProductCatalogue.class
